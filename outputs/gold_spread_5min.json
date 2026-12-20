@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "ts": "2026-12-20 21:00",
+ "ts": "2026-12-20 21:10",
  "window": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -103,8 +103,8 @@
    "close": -0.53
   }
  ],
- "archived_new": 251,
- "stale_min": 2550,
+ "archived_new": 0,
+ "stale_min": 2560,
  "signal": {
   "state": "short_zone",
   "z": 2.16,
