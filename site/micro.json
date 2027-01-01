@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "ts": "2027-01-01 09:50",
+ "ts": "2027-01-01 10:00",
  "window": {
   "start": "2026-12-28",
   "end": "2026-12-31",
@@ -93,8 +93,8 @@
    "close": 1.081
   }
  ],
- "archived_new": 20,
- "stale_min": 1130,
+ "archived_new": 0,
+ "stale_min": 1140,
  "signal": {
   "state": "neutral",
   "z": 0.45,
